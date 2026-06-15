@@ -5,6 +5,7 @@ A deep learning-based image classification project using Convolutional Neural Ne
 * Pen
 * Book
 * Bottle
+  
 The model was developed using TensorFlow/Keras and trained in Google Colab.
 
 PROJECT OVERVIEW:
@@ -12,6 +13,7 @@ A CNN model was trained to recognize and classify images into three categories:
 * Pen
 * Book
 * Bottle
+  
 The model predicts the class of unseen images along with a confidence score.
 
 TECHNOLOGIES USED:
